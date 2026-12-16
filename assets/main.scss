@@ -21,9 +21,10 @@ body::before {
 
 .index {
     text-align: center;
-    color: white;
+    color: #e3e3e3;
     overflow-x: hidden;
 }
+
 
 .index .container {
     min-height: 80vh;
@@ -83,28 +84,34 @@ h3 {
     color: #949799;
 }
 .index a {
-    color: #d1d1d1;
+    color: inherit;
     text-decoration: none;
     border-bottom: 1px dotted;
 }
 
 .index a:hover {
-    border-color: #fff;
+    color: #fff;
 }
 
-.amazon:hover {
-    color: #ff9900;
-    border-color: #000;
+.index a:not(.angellist):not(.amazon):not(.carleton):not(.headless):hover {
+    border-bottom-color: #fff;
 }
 
-.angellist:hover {
-    color: #000;
-    border-color: #fff;
+/* Employer @ links — accent underline only */
+.index a.angellist {
+    border-bottom-color: #B9B7FA;
 }
 
-.carleton:hover {
-    color: #5076af;
-    border-color: #fff;
+.index a.amazon {
+    border-bottom-color: #ff9900;
+}
+
+.index a.carleton {
+    border-bottom-color: #EBCB5A;
+}
+
+.index a.headless {
+    border-bottom-color: #3D7BFF;
 }
 
 
